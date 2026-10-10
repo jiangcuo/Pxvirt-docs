@@ -101,6 +101,7 @@ const zhSidebar = [
           {text: 'ipv6', link: '/zh/case/issue/ipv6'},
           {text: 'win7内部错误', link: '/zh/case/issue/win7-internal-error-hv_vapic'},
           {text: 'MSIx PBA outside of specified BAR', link: '/zh/case/issue/MSIx-PBA-outside-of-specified-BAR'},
+          {text: 'ARM Windows关机黑屏很久', link: '/zh/case/issue/windows-arm-fast-startup-slow-shutdown'},
         ]
       },
       { text: 'proxmox-memory',link: '/zh/case/proxmox-memory'},
@@ -190,6 +191,7 @@ const enSidebar = [
           {text: 'ipv6', link: '/en/case/issue/ipv6'},
           {text: 'win7 internal error', link: '/en/case/issue/win7-internal-error-hv_vapic'},
           {text: 'MSIx PBA outside of specified BAR', link: '/en/case/issue/MSIx-PBA-outside-of-specified-BAR'},
+          {text: 'ARM Windows slow shutdown', link: '/en/case/issue/windows-arm-fast-startup-slow-shutdown'},
 
         ]
       },
