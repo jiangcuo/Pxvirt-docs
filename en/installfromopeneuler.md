@@ -55,7 +55,8 @@ Assume your current IP is 10.10.10.10 and the hostname is pxvirt.
 
 Edit the `/etc/hosts` file:
 
-```bash# Loopback entries; do not change.
+```bash
+# Loopback entries; do not change.
 # For historical reasons, localhost precedes localhost.localdomain:
 127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4
 ::1         localhost localhost.localdomain localhost6 localhost6.localdomain6

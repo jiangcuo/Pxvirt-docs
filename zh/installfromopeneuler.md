@@ -1,6 +1,8 @@
 # 从openeuler 中安装pxvirt
 
-Pxvirt 支持从rhel系列的系统安装，以openeuler 24.03 为底座，支持麒麟v11、麒麟信安9等新版本的服务器操作系统
+Pxvirt 支持从rhel系列的系统安装，以openeuler 24.03 为底座，支持麒麟v11、麒麟信安9等新版本的服务器操作系统。
+
+支持X86_64\aarch64\loongarch64 3种架构
 
 ## 系统准备
 
@@ -20,9 +22,17 @@ vi /etc/default/grub
 
 随后更新grub
 
-```bash
+::: code-group
+
+```bash [openEuler]
 grub2-mkconfig -o /boot/efi/EFI/openEuler/grub.cfg
 ```
+
+```bash [Kylin]
+grub2-mkconfig -o /boot/efi/EFI/kylin/grub.cfg
+```
+
+:::
 
 之后可以重启验证，如下面apparmor是1 启用状态
 
@@ -55,7 +65,8 @@ proxmox-ve的服务需要利用hostname解析ip地址。我们需要配置正确
 
 修改/etc/hosts文件
 
-```bash# Loopback entries; do not change.
+```bash
+# Loopback entries; do not change.
 # For historical reasons, localhost precedes localhost.localdomain:
 127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4
 ::1         localhost localhost.localdomain localhost6 localhost6.localdomain6
@@ -141,9 +152,11 @@ Installing dependencies:
 
 修改网络之前，请确保你能通过ipmi访问或者能够有显示器连接到物理机。
 
-现在Web UI 上配置网络，点击应用
+现在Web UI 上配置网络，点击应用。
 
 ### 禁用NetworkManager
+
+在禁用之前，请必须完成上面的步骤否则重启就断网了。
 
 pve使用`ifupdown2`来进行网络配置，rhel系列系统一般模式安装了`NetworkManager`，因此我们需要禁用其服务。
 
