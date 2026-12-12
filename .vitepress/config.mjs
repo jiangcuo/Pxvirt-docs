@@ -92,6 +92,7 @@ const zhSidebar = [
           {text: 'DirtyFrag', link: '/zh/case/cve/dirtyfrag'},
         ]
       },
+      {text: '华为Atlas310p部署千问', link: '/zh/case/Atlas310p'},
       { text: 'Issues',
         items: [
           {text: 'rockchip', link: '/zh/case/issue/rockchip'},
@@ -182,6 +183,7 @@ const enSidebar = [
           {text: 'DirtyFrag', link: '/en/case/cve/dirtyfrag'},
         ]
       },
+      {text: 'Atlas310p', link: '/zh/case/Atlas310p'},
       { text: 'Issues',
         items: [
           {text: 'rockchip', link: '/en/case/issue/rockchip'},
